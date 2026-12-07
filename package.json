@@ -1,0 +1,53 @@
+{
+  "name": "korean-geocode",
+  "version": "1.0.0",
+  "description": "한국 주소를 좌표로 변환하는 지오코딩 Node.js 라이브러리 | Convert Korean addresses to coordinates.",
+  "keywords": [
+    "korean",
+    "korea",
+    "geocoding",
+    "geocode",
+    "address",
+    "coordinates",
+    "latitude-longitude",
+    "주소좌표변환",
+    "지오코딩",
+    "주소위경도",
+    "좌표변환",
+    "apick"
+  ],
+  "license": "MIT",
+  "author": "APICK (https://apick.app)",
+  "homepage": "https://apick.app/dev_guide/location?utm_source=npm&utm_medium=lib&utm_campaign=korean-geocode",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lead788/korean-geocode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lead788/korean-geocode/issues"
+  },
+  "main": "./src/index.cjs",
+  "module": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs",
+      "require": "./src/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "sideEffects": false
+}
