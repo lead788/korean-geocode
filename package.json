@@ -1,6 +1,6 @@
 {
   "name": "korean-geocode",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "한국 주소를 좌표로 변환하는 지오코딩 Node.js 라이브러리 | Convert Korean addresses to coordinates.",
   "keywords": [
     "korean",
